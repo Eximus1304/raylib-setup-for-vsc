@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "windows-gcc-x64",
+      "compilerPath": "C:/mingw64/bin/gcc.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cStandard": "c11",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/raylib/include"
+      ],
+      "defines": [
+        "PLATFORM_DESKTOP",
+        "GRAPHICS_API_OPENGL_33"
+      ]
+    }
+  ]
+}
